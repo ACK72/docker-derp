@@ -82,8 +82,8 @@ before the image name, and add `-verify-clients` to the `derper` arguments.
 The container user needs socket/WhoIs API access. Without verification, other
 tailnets can use the server.
 
-Dependabot checks Go, Docker and Actions daily. Merged updates and daily scheduled
-builds publish images after both architectures pass security and runtime checks.
+Pushes to `master` and daily scheduled builds publish images after both
+architectures pass security and runtime checks. Dependencies are updated manually.
 
 ## NGINX
 
